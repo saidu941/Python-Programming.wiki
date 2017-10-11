@@ -1,0 +1,6 @@
+![](https://github.com/saidu941/Python-Programming/blob/master/Assignment%203/Documentation/1-1.png)
+![](https://github.com/saidu941/Python-Programming/blob/master/Assignment%203/Documentation/2-1.png)
+![](https://github.com/saidu941/Python-Programming/blob/master/Assignment%203/Documentation/2-2.png)
+![](https://github.com/saidu941/Python-Programming/blob/master/Assignment%203/Documentation/3-1.png)
+![](https://github.com/saidu941/Python-Programming/blob/master/Assignment%203/Documentation/4-3.png)
+![](https://github.com/saidu941/Python-Programming/blob/master/Assignment%203/Documentation/4-4.png)
